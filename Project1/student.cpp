@@ -57,10 +57,10 @@ float student::getgpa() {
 
 //Function to display student details
 void student::getdata() {
-    cout << "|Name: " << getname() << endl;
-    cout << "|Age: " << getage() << endl;
-    cout << "|Roll_No: " << getroll_no() << endl;
-    cout << "|GPA: " << getgpa() << endl;
+    cout << "Name: " << getname() << endl;
+    cout << "Age: " << getage() << endl;
+    cout << "Roll_No: " << getroll_no() << endl;
+    cout << "GPA: " << getgpa() << endl;
     grade(getgpa());
     cout << "\n---------------------------------\n";
 }
@@ -68,34 +68,34 @@ void student::getdata() {
 //Function to determine the grade based on gpa
 void student::grade(float g) {
     if (g == 4.00) {
-        cout << "|Grade :A+" << endl;
+        cout << "Grade :A+" << endl;
     }
     else if (g >= 3.70) {
-        cout << "|Grade :A" << endl;
+        cout << "Grade :A" << endl;
     }
     else if (g >= 3.30) {
-        cout << "|Grade :B+" << endl;
+        cout << "Grade :B+" << endl;
     }
     else if (g >= 3.00) {
-        cout << "|Grade :B" << endl;
+        cout << "Grade :B" << endl;
     }
     else if (g >= 2.70) {
         cout << "Grade :C+" << endl;
     }
     else if (g >= 2.30) {
-        cout << "|Grade :C" << endl;
+        cout << "Grade :C" << endl;
     }
     else if (g >= 2.00) {
-        cout << "|Grade :D+" << endl;
+        cout << "Grade :D+" << endl;
     }
     else if (g >= 1.70) {
-        cout << "|Grade :D" << endl;
+        cout << "Grade :D" << endl;
     }
     else if(g>=0.00 && g<1.70){
-        cout << "|Grade :F" << endl;
+        cout << "Grade :F" << endl;
     }
 	else{
-        cout << "|Grade: None "<<endl;
+        cout << "Grade: None "<<endl;
 	}
 }
 
