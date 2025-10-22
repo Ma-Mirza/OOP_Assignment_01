@@ -1,11 +1,14 @@
 #include "student.h"
 
+//Defaullt Constructor automatically sets the data members to default values
 student::student() {
     name = "Unknown";
     age = 0;
     roll_no = "Not_Assigned";
     gpa = -1;
 }
+
+//Parameterized Constructor to initialize data members with user defined values
 student::student(string n, int a, string r, float g) {
     name = n;
     age = a;
@@ -13,6 +16,7 @@ student::student(string n, int a, string r, float g) {
     gpa = g;
 }
 
+//Definition of setter  functions
 void student::setname(string n) {
     name = n;
 }
@@ -26,6 +30,7 @@ void student::setgpa(float g) {
     gpa = g;
 }
 
+//Definition of getter functions
 string student::getname() {
     return name;
 }
@@ -34,7 +39,7 @@ int student::getage() {
         return age;
     }
     else {
-        cout << "Invalid Age" << endl;
+        return 0;
     }   
 }
 string student::getroll_no() {
@@ -45,11 +50,12 @@ float student::getgpa() {
         return gpa;
     }
     else {
-        cout << "Invalid GPA"<<endl;
+        return -1;
     }
    
 }
 
+//Function to display student details
 void student::getdata() {
     cout << "|Name: " << getname() << endl;
     cout << "|Age: " << getage() << endl;
@@ -59,6 +65,7 @@ void student::getdata() {
     cout << "\n---------------------------------\n";
 }
 
+//Function to determine the grade based on gpa
 void student::grade(float g) {
     if (g == 4.00) {
         cout << "|Grade :A+" << endl;
@@ -92,6 +99,7 @@ void student::grade(float g) {
 	}
 }
 
+//Definition of Destructor
 student::~student() {
-    cout << "|Information of the Student is updated" << endl;
+    cout << "Destructor called for "<<getname() << endl;
 }
